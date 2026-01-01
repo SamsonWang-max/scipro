@@ -1,0 +1,77 @@
+# SciVis Pro 默认配置文件
+# Default Configuration File
+
+# 主题设置
+theme: light  # light, dark, system
+
+# 语言设置
+language: zh_CN  # zh_CN, en_US
+
+# 最近文件
+recent_files: []
+max_recent_files: 10
+
+# 窗口设置
+window:
+  width: 1400
+  height: 900
+  maximized: false
+  x: null
+  y: null
+
+# 编辑器设置
+editor:
+  auto_save: true
+  auto_save_interval: 300  # 秒
+  undo_limit: 100
+  grid_visible: true
+  snap_to_grid: true
+  grid_size: 10
+
+# 导出设置
+export:
+  default_format: png
+  default_dpi: 300
+  default_quality: 95
+  output_directory: ""
+
+# 插件设置
+plugins:
+  enabled_plugins: []
+  plugin_directories: []
+  auto_update: true
+
+# 图表默认设置
+chart:
+  default_colors:
+    - "#2E86AB"
+    - "#A23B72"
+    - "#F18F01"
+    - "#C73E1D"
+    - "#3B1F2B"
+    - "#95C623"
+    - "#5D536B"
+    - "#E8AA14"
+    - "#1B998B"
+    - "#FF6B6B"
+  default_font_family: "sans-serif"
+  default_title_size: 14
+  default_label_size: 12
+  default_tick_size: 10
+  default_line_width: 1.5
+  default_marker_size: 6.0
+
+# 性能设置
+performance:
+  max_data_points: 1000000
+  enable_gpu_acceleration: true
+  cache_size_mb: 512
+
+# 日志设置
+logging:
+  level: INFO
+  console_output: true
+  file_output: true
+  max_file_size_mb: 10
+  backup_count: 5
+

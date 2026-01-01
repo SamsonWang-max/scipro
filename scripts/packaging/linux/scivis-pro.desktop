@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SciVis Pro
+GenericName=Scientific Visualization
+Comment=Professional scientific visualization software
+Exec=scivis-pro %F
+Icon=scivis-pro
+Terminal=false
+Categories=Science;Graphics;Visualization;
+MimeType=application/x-scivispro-project;
+StartupNotify=true
+Keywords=science;visualization;plotting;charts;figures;
+
